@@ -3,7 +3,7 @@ import { Mark } from "../ui";
 
 type Credit = { file: string; title: string; creator: string; license: string; page: string };
 
-const REPO = "https://github.com/alejandrobarreche/sim-madre-coraje-route-optimization";
+const REPO = "https://github.com/rubenelices/sim-madre-coraje-route-optimization";
 
 export function Footer() {
   const [credits, setCredits] = useState<Credit[]>([]);
